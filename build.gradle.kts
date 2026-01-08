@@ -11,8 +11,12 @@ repositories {
 }
 
 dependencies {
-    implementation("com.github.Ryuu-64:java-method-contract:0.3.0")
-    annotationProcessor("com.github.Ryuu-64:java-method-contract:0.3.0")
+    implementation("com.github.Ryuu-64:java-method-contract-annotations:0.5.0")
+    annotationProcessor("com.github.Ryuu-64:java-method-contract-annotations:0.5.0")
+    annotationProcessor("com.github.Ryuu-64:java-method-contract-processor:0.5.0")
+
+    testImplementation("com.github.Ryuu-64:java-method-contract-processor:0.5.0")
+
     // https://mvnrepository.com/artifact/com.google.testing.compile/compile-testing
     testImplementation("com.google.testing.compile:compile-testing:0.23.0")
     // https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-engine
